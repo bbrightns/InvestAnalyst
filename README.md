@@ -6,6 +6,15 @@
 
 </div>
 
+> [!NOTE]
+> **Credit / ที่มาของโปรเจกต์**
+>
+> โปรเจกต์นี้ดัดแปลงมาจาก **[yennanliu/InvestSkill](https://github.com/yennanliu/InvestSkill)** โดยคุณ **[yennanliu](https://github.com/yennanliu)** เกือบทั้งหมด
+> ทักษะการวิเคราะห์ (skills), prompt frameworks และเนื้อหาส่วนใหญ่เป็นผลงานของผู้เขียนต้นฉบับ
+> สิ่งที่ทำเพิ่มใน repo นี้คือการแปล/ปรับเป็นภาษาไทย, ตั้งค่า `AGENTS.md` ให้ตอบเป็นภาษาไทย และหน้าเว็บเรียนรู้ภาษาไทย เพื่อใช้งานส่วนตัว
+>
+> *This is a Thai-language adaptation of [yennanliu/InvestSkill](https://github.com/yennanliu/InvestSkill), used under the MIT License. All credit for the original skills and frameworks goes to the original author. For the full and up-to-date version, please use the original repository.*
+
 ---
 
 ## 🎯 โครงสร้างโปรเจกต์ (Project Structure)
@@ -74,4 +83,6 @@ InvestAnalyst/
 
 ## 📄 License
 
-MIT License
+MIT License — Copyright (c) 2026 [yennanliu](https://github.com/yennanliu) (ผู้เขียนต้นฉบับ [InvestSkill](https://github.com/yennanliu/InvestSkill))
+
+ดูรายละเอียดในไฟล์ [`LICENSE`](LICENSE) ส่วนที่ดัดแปลงเป็นภาษาไทยเผยแพร่ภายใต้ MIT License เช่นเดียวกัน
